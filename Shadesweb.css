@@ -1,0 +1,158 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #E4EEF8;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 1rem 5rem;
+    height: 10vh;
+    /* border: 2px solid red; */
+}
+
+.naviation {
+    /* border: 2px solid red; */
+    display: flex;
+    gap: 3rem;
+}
+
+.logo{
+    font-size: 1.1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo img {
+    margin-top: 5px;
+    font-sixe: 1.2rem;
+}
+
+nav {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+nav a {
+    font-size: 0.8rem;
+}
+
+header button {
+    padding: 5px 2rem;
+    color: #2B88F5;
+    border: 2px solid #2B88F5;
+    font-weight: bold;
+    background-color: transparent;
+    border-radius: 4px;
+}
+
+/* ---------------------------------- */
+
+main {
+    min-height: 85vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+}
+
+.hero {
+    /* border: 2px solid red; */
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    line-height: 3.2rem;
+}
+
+p {
+    color: #60656B;
+    font-size: 0.9rem;
+}
+
+.tinyPara {
+    font-size: 0.8rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    /* color: rgb(150, 150, 150); */
+}
+
+.form input, button {
+    padding: 10px;
+    border: none;
+    outline: none;
+}
+
+.form button {
+    background-color: #FA593D;
+    color: white;
+    font-weight: bold;
+    padding: 10px 2rem;
+}
+
+/* ----------------- */
+
+.features {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.features .card {
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    gap: 1rem;
+
+    /* border: 2px solid red; */
+}
+
+.features .card i{
+    margin-top: 5px;
+    color: #2B88F5;
+    font-size: 1.2rem;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* ---------------------------------- */
+
+footer {
+    /* background-color: black;
+    color: white; */
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 5vh;
+}
